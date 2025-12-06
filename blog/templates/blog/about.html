@@ -1,0 +1,42 @@
+﻿{% extends 'blog/base.html' %}
+
+{% block title %}About Us - My Blog{% endblock %}
+
+{% block content %}
+    <h1 class="page-title">About Our Blog</h1>
+    
+    <div class="about-content">
+        <p>Welcome to our Django-powered blog! This project demonstrates:</p>
+        
+        <ul>
+            <li>Dynamic content display using Django templates</li>
+            <li>Template inheritance with base templates</li>
+            <li>CSS styling for a beautiful design</li>
+            <li>Database integration with Django ORM</li>
+        </ul>
+        
+        <p>We built this blog to learn Django web development and share our knowledge with others.</p>
+        
+        <div class="features">
+            <h2>Features</h2>
+            <div class="feature-grid">
+                <div class="feature">
+                    <h3>📝 Dynamic Posts</h3>
+                    <p>Content loaded from database</p>
+                </div>
+                <div class="feature">
+                    <h3>🎨 Beautiful Design</h3>
+                    <p>Custom CSS styling</p>
+                </div>
+                <div class="feature">
+                    <h3>📱 Responsive</h3>
+                    <p>Works on all devices</p>
+                </div>
+                <div class="feature">
+                    <h3>⚡ Fast & Secure</h3>
+                    <p>Powered by Django</p>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}

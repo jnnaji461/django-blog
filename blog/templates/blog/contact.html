@@ -1,0 +1,47 @@
+<!-- blog/templates/blog/contact.html -->
+{% extends 'blog/base.html' %}
+
+{% block title %}Contact Us - My Blog{% endblock %}
+
+{% block content %}
+    <h1 class="page-title">Contact Us</h1>
+    
+    <div class="contact-container">
+        <div class="contact-info">
+            <h2>Get in Touch</h2>
+            <p>Have questions or suggestions? We'd love to hear from you!</p>
+            
+            <div class="contact-details">
+                <div class="contact-item">
+                    <h3>📧 Email</h3>
+                    <p>contact@myblog.com</p>
+                </div>
+                <div class="contact-item">
+                    <h3>📍 Location</h3>
+                    <p>123 Blog Street, Web City</p>
+                </div>
+                <div class="contact-item">
+                    <h3>📞 Phone</h3>
+                    <p>(123) 456-7890</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="contact-form">
+            <h2>Send Message</h2>
+            <form method="post">
+                {% csrf_token %}
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </div>
+{% endblock %}

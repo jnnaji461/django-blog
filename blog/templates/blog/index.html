@@ -1,0 +1,26 @@
+﻿{% extends 'blog/base.html' %}
+
+{% block title %}Home - My Blog{% endblock %}
+
+{% block content %}
+    <h1 class="page-title">Latest Blog Posts</h1>
+    
+    {% for post in posts %}
+    <article class="post-card">
+        <div class="post-meta">
+            <time datetime="{{ post.published_date|date:'Y-m-d' }}">
+                {{ post.published_date|date:"F d, Y" }}
+            </time>
+        </div>
+        <h2 class="post-title">{{ post.title }}</h2>
+        <div class="post-content">
+            {{ post.content|truncatewords:50|linebreaks }}
+        </div>
+        <a href="#" class="read-more">Read More →</a>
+    </article>
+    {% empty %}
+    <div class="no-posts">
+        <p>No blog posts yet. Check back soon!</p>
+    </div>
+    {% endfor %}
+{% endblock %}
